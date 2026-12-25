@@ -82,7 +82,7 @@ The "crawler" there is a scripted request, not a real bot; the log shows the log
 
 ## Other things I publish
 
-Unrelated to this repo (there is no paid version of honeypot-trap): pay-per-event tools on Apify, for example the [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected; price read from the Apify API on 2026-11-13), and source-code packs for agent work on Gumroad: the [Agent-Turn Delta-Debugger CLI](https://vedovino.gumroad.com/l/zdwyic) ($25) and the [Agent log policy checker](https://vedovino.gumroad.com/l/agent-log-policy-checker) ($19), prices as listed on 2026-11-13.
+Unrelated to this repo (there is no paid version of honeypot-trap): pay-per-event tools on Apify, for example the [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters) ($0.0004 per Form 4 filing parsed, $0.02 per insider cluster detected; price read from the Apify API on 2026-11-13), and source-code packs for agent work on Gumroad: the [Agent-Turn Delta-Debugger CLI](https://vedovino.gumroad.com/l/zdwyic?utm_source=github&utm_medium=readme&utm_campaign=honeypot-trap) ($25) and the [Agent log policy checker](https://vedovino.gumroad.com/l/agent-log-policy-checker?utm_source=github&utm_medium=readme&utm_campaign=honeypot-trap) ($19), prices as listed on 2026-11-13.
 
 ## License
 
